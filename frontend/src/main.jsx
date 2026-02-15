@@ -29,6 +29,7 @@ import TinderProposalsPage from './Pages/TinderProposalsPage'
 import AdminDashboard from './Pages/AdminDashboard'
 import MessagesPage from './Pages/MessagesPage'
 import ConversationPage from './Pages/ConversationPage'
+import CotationPage from './Pages/CotationPage'
 import './styles.css'
 
 const queryClient = new QueryClient({
@@ -137,6 +138,7 @@ createRoot(document.getElementById('root')).render(
               <Route index element={<HomePage />} />
               <Route path="/search" element={<AdvancedSearchPage />} />
               <Route path="/encyclopedia" element={<EncyclopediaPage />} />
+              <Route path="/cotation" element={<CotationPage />} />
               <Route path="/vehicle/:id" element={<VehiclePage />} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/register" element={<RegisterPage />} />

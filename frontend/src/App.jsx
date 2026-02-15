@@ -52,6 +52,10 @@ export default function App() {
                   📚 Encyclopédie
                 </Link>
 
+                <Link to="/cotation" className="nav-link">
+                  📊 Cotation
+                </Link>
+
                 {isAuthenticated && (
                   <>
                     <Link to="/favorites" className="nav-link">
